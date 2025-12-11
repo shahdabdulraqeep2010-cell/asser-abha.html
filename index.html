@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مرحبا بكم في أبها</title>
+
+    <!-- الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- أيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f4f6f5;
+            scroll-behavior: smooth;
+        }
+
+        /* ألوان أبها */
+        :root {
+            --sky-blue: #6ec9e0;
+            --mountain-green: #567d46;
+            --gold: #d4b483;
+            --fog-gray: #dfe3e2;
+        }
+
+        /* الهيدر */
+        header {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                        url('file:///c:/Users/HP/Desktop/Abhahtml/images/5877662543172537297.jpg') center/cover no-repeat;
+            height: 90vh;
+            color: white;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header h1 {
+            font-size: 60px;
+            margin: 0;
+            font-weight: 900;
+            text-shadow: 0 4px 10px #000;
+        }
+
+        header p {
+            font-size: 22px;
+            margin-top: 10px;
+        }
+
+        /* القائمة */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            z-index: 999;
+            padding: 10px 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            color: var(--mountain-green);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--sky-blue);
+        }
+
+        /* الأقسام */
+        section {
+            padding: 80px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            font-size: 32px;
+            color: var(--mountain-green);
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        section h2::after {
+            content: "";
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: var(--gold);
+            bottom: -10px;
+            right: 0;
+            border-radius: 5px;
+        }
+
+        .box {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+        .box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 5px 18px rgba(0,0,0,0.18);
+        }
+
+        /* الفيديو */
+        .video {
+            margin-top: 20px;
+            width: 100%;
+            height: 350px;
+            border-radius: 15px;
+        }
+
+        /* زر العودة للأعلى */
+        #topBtn {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: var(--sky-blue);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 55px;
+            height: 55px;
+            font-size: 22px;
+            cursor: pointer;
+            display: none;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        #topBtn:hover {
+            background: var(--gold);
+        }
+
+        /* نموذج التواصل */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        form input, form textarea {
+            padding: 12px;
+            border: 2px solid var(--fog-gray);
+            border-radius: 10px;
+            font-size: 16px;
+        }
+
+        form button {
+            background: var(--mountain-green);
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 18px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: var(--sky-blue);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#intro">مقدمة</a>
+    <a href="#climate">المناخ</a>
+    <a href="#nature">الطبيعة</a>
+    <a href="#container">الثقافه</a>
+    <a href="#birds">الطيور</a>
+    <a href="#reserves">المحميات</a>
+    <a href="#gallary">معرض الصور</a>
+    <a href="#map">الخريطة</a>
+    <a href="#contact">تواصل</a>
+</nav>
+
+<header>
+    <h1>مرحباً بكم في أبها</h1>
+    <p>مدينة الجمال والطبيعة الخلابة</p>
+</header>
+
+<section id="intro">
+    <h2>قبل أن نبدأ</h2>
+    <div class="box">
+        <p>دعونا نترككم مع مقطع تعريف عن أبها البهية:</p>
+
+        <iframe class="video" src="4.mp4"></iframe>
+
+        <h3 style="margin-top:20px;">مقدمة عن مدينة أبها</h3>
+        <p>
+            أبها هي عاصمة منطقة عسير جنوب غرب المملكة العربية السعودية، وتعد من أجمل المدن السياحية...
+        </p>
+    </div>
+</section>
+
+<section id="climate">
+    <h2>المناخ والطقس في أبها</h2>
+    <div class="box">
+        <p><b>الصيف:</b> معتدل 18–28° مع أمطار وضباب.</p>
+        <p><b>الشتاء:</b> بارد قد يصل إلى 5°.</p>
+        <p><b>الأمطار:</b> من أكثر المدن هطولاً.</p>
+        <p><b>الظواهر:</b> ضباب وسحب منخفضة.</p>
+    </div>
+</section>
+
+<section id="nature">
+    <h2>المقومات الطبيعية والسياحية</h2>
+    <div class="box">
+        <h3>المقومات الطبيعية</h3>
+        <ul>
+            <li>جبال السروات</li>
+            <li>منتزه السودة</li>
+            <li>الغابات والوديان</li>
+        </ul>
+
+        <h3>المقومات السياحية</h3>
+        <ul>
+            <li>قرية المفتاحة</li>
+            <li>قلعة شمسان</li>
+            <li>التلفريك</li>
+            <li>بحيرة السد</li>
+        </ul>
+
+        <img src="5877662543172537295.jpg"
+             style="width:100%; border-radius:15px; margin-top:20px;">
+    </div>
+    <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الثقافة في أبها</title>
+    <style>
+        body {
+            font-family: "Tahoma", sans-serif;
+            background-color: #f5f5f5;
+            line-height: 1.8;
+            margin: 30px;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #6a1b9a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>شارع الفن في مدينة أبها</h1>
+        <p>
+            الثقافة في مدينة أبها هي فعالية عامة تسعى إلى نشر الفن التشكيلي، وتسليط الضوء على المبدعين والموهوبين.
+            يتزين شارع الفن بأشجار "الجاكرندا" البنفسجية، والألوان المتنوعة في اللوحات أو المعالم أو المرافق،
+            أو المظلات، ويحتوي على النافورة الراقصة، وممشى طويل يمتد من بحيرة سد أبها، ويمر بعدد من مباني
+            المؤسسات والقطاعات الحكومية.
+        </p>
+        <p>
+            يقام في شارع الفن عدد من الفعاليات في منتصف شهر يوليو من كل عام، ومنها الحفلات والمسابقات،
+            والفعاليات الحية على مسرح شارع الفن، والمطاعم والمقاهي، والألعاب الرياضية الصعبة،
+            والاسكيتنج، وعرض السيارات الكلاسيكية.
+        </p>
+        <p>
+            كما تتميز الفعالية بوجود سجادة الزهور بألوانها المتنوعة والممتدة في الجزء الخاص بالممشى،
+            إضافة إلى بعض الأنشطة المناسبة للأطفال مثل التعلم على الرسم، والإنشاد والاستعراض،
+            وألعاب الخفة والتمثيل.
+        </p>
+    </div>
+</body>
+</html>
+</section>
+
+<section id="birds">
+    <h2>الطيور النادرة في أبها</h2>
+    <div class="box">
+        <p>تتميز أبها بتنوع بيولوجي واسع...</p>
+        <ul>
+            <li>الهدهد الأفريقي</li>
+            <li>الصقر الوكري</li>
+            <li>القمري المهاجر</li>
+            <li>البلبل الحسيني</li>
+        </ul>
+
+        <img src="5877662543172537299.jpg"
+             style="width:100%; border-radius:15px; margin-top:20px;">
+    </div>
+</section>
+
+<section id="reserves">
+    <h2>المحميات الطبيعية</h2>
+    <div class="box">
+        <p>من أبرز المحميات: ريدة، السودة، جرف ريدة…</p>
+
+        <img src="5877662543172537296.jpg"
+             style="width:100%; border-radius:15px; margin-top:20px;">
+    </div>
+</section>
+
+<section id="map">
+    <h2>خريطة مدينة أبها</h2>
+    <div class="box">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3474.22204177405!2d42.505305!3d18.216381!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15e469dbef674e67%3A0x1c3714f9c9f29c0b!2z2KfZhNiq2K3ZitmE!5e0!3m2!1sar!2ssa!4v1707050000000"
+                width="100%" height="350" style="border:0; border-radius:15px;"></iframe>
+    </div>
+    <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>معرض صور شارع الفن – أبها</title>
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            background: #f3f3f3;
+            margin: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #6a1b9a;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>معرض صور شارع الفن – أبها</h1>
+
+    <div class="gallery">
+        <img src="5897800167354731353.jpg" alt=" 1">
+        <img src="5897800167354731352.jpg" alt=" 2">
+        <img src="5897800167354731355.jpg" alt=" 3">
+        <img src="5897800167354731356.jpg" alt=" 4">
+        <img src="5897800167354731357.jpg" alt=" 5">
+        <img src="5877662543172537292.jpg" alt=" 6">
+        <img src="5877662543172537294.jpg" alt=" 7">
+        <img src="5877662543172537297.jpg" alt=" 8">
+        <img src="5897800167354731358.jpg" alt=" 9">
+    </div>
+
+</body>
+</html>
+</section>
+
+<section id="contact">
+    <h2>نموذج التواصل</h2>
+    <div class="box">
+        <form>
+            <input type="text" placeholder="الاسم">
+            <input type="email" placeholder="البريد">
+            <textarea rows="5" placeholder="رسالتك"></textarea>
+            <button>إرسال</button>
+        </form>
+    </div>
+</section>
+
+<button id="topBtn"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script>
+    const btn = document.getElementById("topBtn");
+
+    window.onscroll = function() {
+        btn.style.display = window.scrollY > 400 ? "block" : "none";
+    };
+    btn.onclick = function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+</script>
+
+</body>
+</html>
